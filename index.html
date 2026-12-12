@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'">
+    <title>Local Terminal</title>
+    <link rel="stylesheet" href="node_modules/@xterm/xterm/css/xterm.css">
+    <link rel="stylesheet" href="terminal.css">
+    <script defer src="node_modules/@xterm/xterm/lib/xterm.js"></script>
+    <script defer src="node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+    <script defer src="renderer.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Desks">
+        <button type="button" data-desk="a" aria-controls="desk-a" aria-pressed="true">Desk A</button>
+        <button type="button" data-desk="b" aria-controls="desk-b" aria-pressed="false">Desk B</button>
+      </nav>
+    </header>
+    <main>
+      <section id="desk-a" aria-label="Desk A terminal"></section>
+      <section id="desk-b" aria-label="Desk B terminal" hidden></section>
+    </main>
+    <footer role="status" id="status">Starting shell…</footer>
+  </body>
+</html>

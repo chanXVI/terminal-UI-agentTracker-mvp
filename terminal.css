@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  background: #10141b;
+  color: #e3e9f0;
+  font: 13px system-ui, sans-serif;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 100vh;
+  margin: 0;
+}
+
+main {
+  min-width: 0;
+  overflow: hidden;
+  padding: 12px 14px;
+}
+
+footer {
+  border-top: 1px solid #28313d;
+  color: #aebccc;
+  padding: 8px 14px;
+}
+
+header {
+  padding: 8px 14px;
+  border-bottom: 1px solid #28313d;
+}
+
+nav {
+  display: flex;
+  gap: 6px;
+}
+
+button {
+  font: inherit;
+  padding: 6px 12px;
+  background: transparent;
+  color: #aebccc;
+  border: 1px solid #455365;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  color: #fff;
+  background: #32445c;
+  border-color: #8aa6c8;
+}
+
+main section {
+  height: 100%;
+}
